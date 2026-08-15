@@ -1,0 +1,14 @@
+{
+  "slug": "testedetokens",
+  "name": "Teste de Tokens",
+  "emoji": "⚡",
+  "level": 1,
+  "formatVersion": 1,
+  "fonts": [
+    { "family": "Satoshi", "file": "satoshi-300.woff2", "weight": 300, "role": "sans" },
+    { "family": "Satoshi", "file": "satoshi-400.woff2", "weight": 400, "role": "sans" },
+    { "family": "Satoshi", "file": "satoshi-500.woff2", "weight": 500, "role": "sans" },
+    { "family": "Satoshi", "file": "satoshi-700.woff2", "weight": 700, "role": "sans" },
+    { "family": "JetBrains Mono", "file": "jetbrains-mono-400.woff2", "weight": 400, "role": "mono" }
+  ]
+}

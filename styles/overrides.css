@@ -1,0 +1,59 @@
+/* LegatIA Dark — Glass Morphism Overrides */
+
+[data-theme="custom-legatia-dark-dark"] body {
+  --accent-fg: #ffffff;
+  --json-key: #66d9e8;
+  --json-str: #68ba38;
+  --json-num: #22b8cf;
+  --json-bool: #eb6363;
+}
+
+[data-theme="custom-legatia-dark-dark"] .sidebar {
+  backdrop-filter: blur(12px);
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+[data-theme="custom-legatia-dark-dark"] .topbar {
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+[data-theme="custom-legatia-dark-dark"] .chat-container {
+  background: #0a0a0a;
+}
+
+[data-theme="custom-legatia-dark-dark"] .message-bubble {
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+}
+
+[data-theme="custom-legatia-dark-dark"] .input-area {
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+[data-theme="custom-legatia-dark-dark"] .code-block {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  background: #111111;
+}
+
+[data-theme="custom-legatia-dark-dark"] button.primary {
+  background: rgba(34, 184, 207, 0.15);
+  border: 1px solid rgba(34, 184, 207, 0.30);
+  border-radius: 10px;
+  backdrop-filter: blur(8px);
+  color: #22b8cf;
+}
+
+/* Light mode */
+[data-theme="custom-legatia-dark-light"] body {
+  --accent-fg: #ffffff;
+  --json-key: #0c8599;
+  --json-str: #4d8c2a;
+  --json-num: #0b7285;
+  --json-bool: #c92a2a;
+}
